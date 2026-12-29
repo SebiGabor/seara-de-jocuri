@@ -15,3 +15,11 @@ tr.mine{box-shadow:inset 5px 0 var(--vote)}.yes{background:var(--vote);border-co
 @media(max-width:850px){thead{display:none}table,tbody,tr,td{display:block}table{background:none}
 tr{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:12px 0;padding:8px}td{border:0;padding:3px 6px}
 td[data-l]:before{content:attr(data-l) ": ";color:var(--mut)}}
+.grow{flex:1;min-width:150px}small{opacity:.75;margin-left:4px}
+.tabs{position:sticky;top:0;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--bg);padding:8px 0}
+.tabs button{padding:6px 2px;font-weight:700}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 16px;padding-left:12px;border-left:3px solid var(--felt)}
+.host{--c:#2f8f74}.own{--c:#5b7fd1}.noown{--c:#c8702f}
+.cat{border-radius:99px;border:2px solid var(--c)}.cat.sel{background:color-mix(in srgb,var(--c) 22%,var(--card));font-weight:700}
+.tag{display:inline-block;font-size:.8rem;padding:0 8px;border-radius:6px;background:color-mix(in srgb,var(--c,var(--vote)) 25%,transparent)}
+.item .row{margin:4px 0}.done .n{text-decoration:line-through;opacity:.65}
